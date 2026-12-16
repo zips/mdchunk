@@ -1,0 +1,22 @@
+{
+  "name": "mdchunk",
+  "version": "0.1.0",
+  "description": "Split Markdown into retrieval-sized chunks that keep their headings and never cut a code block in half.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "mdchunk": "dist/cli.js" },
+  "main": "dist/mdchunk.js",
+  "types": "dist/mdchunk.d.ts",
+  "files": ["dist"],
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "typecheck": "tsc --noEmit -p tsconfig.test.json",
+    "test": "node --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
